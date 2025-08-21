@@ -19,10 +19,6 @@ This repository contains a simple console-based implementation of the **2048 gam
 * **D** -> Move Right
 * **Q** -> Quit game
 
-## 📁 Project Structure
-├── main.cpp         # Main game code
-├── highscore.txt    # File storing the highest score
-└── README.md        # Project documentation
 
 ## 🚀 How to Run
 
